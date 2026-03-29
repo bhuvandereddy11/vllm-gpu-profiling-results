@@ -1,0 +1,151 @@
+{
+  "hardware": {
+    "gpu": "T4",
+    "num_gpus": 1
+  },
+  "model": {
+    "model_name": "qwen3b",
+    "model_dir": "/home/ubuntu/gpu-profiling/models/qwen2_5_3b_instruct_awq",
+    "dtype": "auto",
+    "max_model_len": 4096
+  },
+  "workload": {
+    "type": "synthetic",
+    "input_token_count": 2500,
+    "output_token_count": 2500,
+    "num_requests": 20,
+    "warmup_requests": 3,
+    "concurrency": 8,
+    "max_new_tokens": 2500,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "timeout_s": 600
+  },
+  "profiling": {
+    "nsys": {
+      "profile_baseline": true,
+      "profile_best": true
+    }
+  },
+  "metrics": {
+    "primary": "p95_total_ms"
+  },
+  "experiment": {
+    "screening_requests": 20,
+    "final_requests": 50,
+    "top_k_final": 4
+  },
+  "knobs": [
+    {
+      "name": "enable_chunked_prefill",
+      "off_flags": [
+        "--no-enable-chunked-prefill"
+      ],
+      "on_flags": [
+        "--enable-chunked-prefill"
+      ]
+    },
+    {
+      "name": "enable_prefix_caching",
+      "off_flags": [
+        "--no-enable-prefix-caching"
+      ],
+      "on_flags": [
+        "--enable-prefix-caching"
+      ]
+    },
+    {
+      "name": "enforce_eager",
+      "off_flags": [
+        "--no-enforce-eager"
+      ],
+      "on_flags": [
+        "--enforce-eager"
+      ]
+    },
+    {
+      "name": "disable_log_stats",
+      "off_flags": [],
+      "on_flags": [
+        "--disable-log-stats"
+      ]
+    },
+    {
+      "name": "gpu_memory_utilization",
+      "off_flags": [
+        "--gpu-memory-utilization",
+        "0.85"
+      ],
+      "on_flags": [
+        "--gpu-memory-utilization",
+        "0.90"
+      ]
+    },
+    {
+      "name": "block_size",
+      "off_flags": [
+        "--block-size",
+        "16"
+      ],
+      "on_flags": [
+        "--block-size",
+        "32"
+      ]
+    }
+  ],
+  "_server_old": {
+    "gpu_memory_utilization": [
+      0.85,
+      0.9
+    ],
+    "enable_chunked_prefill": [
+      true
+    ],
+    "attention_backend": [
+      "FLASHINFER"
+    ],
+    "block_size": [
+      16,
+      32
+    ],
+    "enable_prefix_caching": [
+      true,
+      false
+    ],
+    "max_num_batched_tokens": [
+      2560,
+      3072
+    ],
+    "enforce_eager": [
+      true
+    ],
+    "disable_log_requests": [
+      false,
+      true
+    ],
+    "disable_log_stats": [
+      false,
+      true
+    ]
+  },
+  "server": {
+    "model_dir": "/home/ubuntu/gpu-profiling/models/qwen2_5_3b_instruct_awq",
+    "dtype": "auto",
+    "max_model_len": 6144,
+    "host": "127.0.0.1",
+    "port": 8000,
+    "max_num_seqs": 16,
+    "swap_space": 4,
+    "kv_cache_dtype": "auto",
+    "gpu_memory_utilization": 0.85,
+    "max_num_batched_tokens": 1024,
+    "block_size": 16,
+    "enable_chunked_prefill": false,
+    "enable_prefix_caching": false,
+    "enforce_eager": false,
+    "disable_log_stats": false
+  },
+  "dataset": {
+    "prompts_jsonl": "data/sharegpt_qwen_isl2500.jsonl"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "combo_id": "0000",
+  "assignment": {
+    "enable_chunked_prefill": false,
+    "enforce_eager": false,
+    "enable_prefix_caching": false,
+    "disable_log_stats": false
+  },
+  "flags": [
+    "--no-enable-chunked-prefill",
+    "--no-enforce-eager",
+    "--no-enable-prefix-caching"
+  ],
+  "run_dir": "artifacts/autotune_run8/stage1/combo_0000",
+  "ok": true,
+  "reason": "ok",
+  "client_stats": {
+    "p50_total_ms": 10114.002108573914,
+    "p95_total_ms": 67798.25627803802,
+    "p95_e2e_latency_ms": 67798.25627803802,
+    "p99_total_ms": 69921.93054676056,
+    "p50_ttft_ms": 606.0689687728882,
+    "p95_ttft_ms": 1373.8838791847218,
+    "p99_ttft_ms": 1828.3747410774222,
+    "decode_tok_s": 106.153072,
+    "throughput_chunks_s": 106.153072,
+    "total_output_chunks": 36561,
+    "requests_per_s": 0.145173,
+    "avg_output_chunks_per_request": 731.22,
+    "wall_s": 344.417729
+  },
+  "server_cmd": [
+    "vllm",
+    "serve",
+    "/home/ubuntu/gpu-profiling/models/qwen3b",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8000",
+    "--dtype",
+    "float16",
+    "--gpu-memory-utilization",
+    "0.85",
+    "--max-model-len",
+    "5120",
+    "--no-enable-chunked-prefill",
+    "--no-enforce-eager",
+    "--no-enable-prefix-caching"
+  ],
+  "score": 67798.25627803802
+}

@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "reason": "ok",
+  "server_cmd": [
+    "vllm",
+    "serve",
+    "/home/ubuntu/gpu-profiling/models/qwen3b",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8000",
+    "--dtype",
+    "float16",
+    "--gpu-memory-utilization",
+    "0.85",
+    "--max-model-len",
+    "2048",
+    "--no-enable-chunked-prefill",
+    "--enforce-eager",
+    "--max-num-batched-tokens",
+    "2560",
+    "--no-enable-prefix-caching",
+    "--disable-log-stats"
+  ],
+  "server_stdout_tail": ": /v1/audio/transcriptions, Methods: POST\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:26:02 [launcher.py:46] Route: /v1/audio/translations, Methods: POST\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:26:02 [launcher.py:46] Route: /ping, Methods: GET\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:26:02 [launcher.py:46] Route: /ping, Methods: POST\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:26:02 [launcher.py:46] Route: /invocations, Methods: POST\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:26:02 [launcher.py:46] Route: /classify, Methods: POST\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:26:02 [launcher.py:46] Route: /v1/embeddings, Methods: POST\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:26:02 [launcher.py:46] Route: /score, Methods: POST\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:26:02 [launcher.py:46] Route: /v1/score, Methods: POST\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:26:02 [launcher.py:46] Route: /rerank, Methods: POST\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:26:02 [launcher.py:46] Route: /v1/rerank, Methods: POST\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:26:02 [launcher.py:46] Route: /v2/rerank, Methods: POST\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:26:02 [launcher.py:46] Route: /pooling, Methods: POST\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47080 - \"GET /v1/models HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     127.0.0.1:47090 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO 02-26 05:27:18 [launcher.py:110] Shutting down FastAPI HTTP server.\n",
+  "server_stderr_tail": "\u001b[0;36m(EngineCore_DP0 pid=243308)\u001b[0;0m \rLoading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]\n\u001b[0;36m(EngineCore_DP0 pid=243308)\u001b[0;0m \rLoading safetensors checkpoint shards:  50% Completed | 1/2 [00:02<00:02,  2.02s/it]\n\u001b[0;36m(EngineCore_DP0 pid=243308)\u001b[0;0m \rLoading safetensors checkpoint shards: 100% Completed | 2/2 [00:05<00:00,  2.86s/it]\n\u001b[0;36m(EngineCore_DP0 pid=243308)\u001b[0;0m \rLoading safetensors checkpoint shards: 100% Completed | 2/2 [00:05<00:00,  2.73s/it]\n\u001b[0;36m(EngineCore_DP0 pid=243308)\u001b[0;0m \n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     Started server process [243287]\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     Waiting for application startup.\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     Application startup complete.\n[rank0]:[W226 05:27:18.828564917 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     Shutting down\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     Waiting for application shutdown.\n\u001b[0;36m(APIServer pid=243287)\u001b[0;0m INFO:     Application shutdown complete.\n",
+  "client_stats": {
+    "p50_total_ms": 3587.0208740234375,
+    "p95_total_ms": 3597.398281097412,
+    "p95_e2e_latency_ms": 3597.398281097412,
+    "p99_total_ms": 3598.4963417053223,
+    "p50_ttft_ms": 79.39064502716064,
+    "p95_ttft_ms": 83.11502933502199,
+    "p99_ttft_ms": 89.93061542510986,
+    "decode_tok_s": 32.868724,
+    "throughput_chunks_s": 32.868724,
+    "total_output_chunks": 2111,
+    "requests_per_s": 0.311404,
+    "avg_output_chunks_per_request": 105.55,
+    "wall_s": 64.225188
+  }
+}

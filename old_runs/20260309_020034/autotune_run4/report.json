@@ -1,0 +1,74 @@
+{
+  "primary_metric": "p95_total_ms",
+  "baseline_combo_id": "00000",
+  "winner_combo_id": "00101",
+  "winner_flags": [
+    "--no-enable-chunked-prefill",
+    "--no-enforce-eager",
+    "--max-num-batched-tokens",
+    "9216",
+    "--no-enable-prefix-caching",
+    "--disable-log-stats"
+  ],
+  "baseline_stats": {
+    "p50_total_ms": 3849.939465522766,
+    "p95_total_ms": 3911.441206932068,
+    "p95_e2e_latency_ms": 3911.441206932068,
+    "p99_total_ms": 3911.4466428756714,
+    "p50_ttft_ms": 183.0199956893921,
+    "p95_ttft_ms": 187.12202310562134,
+    "p99_ttft_ms": 187.38892793655396,
+    "decode_tok_s": 110.043102,
+    "throughput_chunks_s": 110.043102,
+    "total_output_chunks": 2111,
+    "requests_per_s": 1.042568,
+    "avg_output_chunks_per_request": 105.55,
+    "wall_s": 19.183392
+  },
+  "best_stats": {
+    "p50_total_ms": 3855.497121810913,
+    "p95_total_ms": 3906.0070753097534,
+    "p95_e2e_latency_ms": 3906.0070753097534,
+    "p99_total_ms": 3906.20313167572,
+    "p50_ttft_ms": 186.5241527557373,
+    "p95_ttft_ms": 188.14955949783325,
+    "p99_ttft_ms": 188.32876443862915,
+    "decode_tok_s": 109.958587,
+    "throughput_chunks_s": 109.958587,
+    "total_output_chunks": 2111,
+    "requests_per_s": 1.041768,
+    "avg_output_chunks_per_request": 105.55,
+    "wall_s": 19.198137
+  },
+  "delta": {
+    "p50_total_ms": {
+      "baseline": 3849.939465522766,
+      "best": 3855.497121810913
+    },
+    "p95_total_ms": {
+      "baseline": 3911.441206932068,
+      "best": 3906.0070753097534
+    },
+    "p50_ttft_ms": {
+      "baseline": 183.0199956893921,
+      "best": 186.5241527557373
+    },
+    "p95_ttft_ms": {
+      "baseline": 187.12202310562134,
+      "best": 188.14955949783325
+    },
+    "decode_tok_s": {
+      "baseline": 110.043102,
+      "best": 109.958587
+    },
+    "wall_s": {
+      "baseline": 19.183392,
+      "best": 19.198137
+    },
+    "improvement_pct": {
+      "p95_total_ms": 0.139,
+      "p95_ttft_ms": -0.549,
+      "decode_tok_s": -0.077
+    }
+  }
+}
