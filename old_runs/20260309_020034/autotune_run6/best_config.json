@@ -1,0 +1,85 @@
+{
+  "combo_id": "00001",
+  "flags": [
+    "--no-enable-chunked-prefill",
+    "--no-enforce-eager",
+    "--max-num-batched-tokens",
+    "3072",
+    "--no-enable-prefix-caching",
+    "--disable-log-stats"
+  ],
+  "assignment": {
+    "enable_chunked_prefill": false,
+    "enforce_eager": false,
+    "max_num_batched_tokens": false,
+    "enable_prefix_caching": false,
+    "disable_log_stats": true
+  },
+  "client_stats": {
+    "p50_total_ms": 13415.804743766785,
+    "p95_total_ms": 14561.698305606842,
+    "p95_e2e_latency_ms": 14561.698305606842,
+    "p99_total_ms": 14562.341377735138,
+    "p50_ttft_ms": 552.1460771560669,
+    "p95_ttft_ms": 564.614725112915,
+    "p99_ttft_ms": 565.7591724395752,
+    "decode_tok_s": 34.166583,
+    "throughput_chunks_s": 34.166583,
+    "total_output_chunks": 5810,
+    "requests_per_s": 0.117613,
+    "avg_output_chunks_per_request": 290.5,
+    "wall_s": 170.049199
+  },
+  "baseline_stats": {
+    "p50_total_ms": 13407.927989959717,
+    "p95_total_ms": 14573.268103599548,
+    "p95_e2e_latency_ms": 14573.268103599548,
+    "p99_total_ms": 14580.58379650116,
+    "p50_ttft_ms": 548.3134984970093,
+    "p95_ttft_ms": 564.1180872917175,
+    "p99_ttft_ms": 564.6535277366638,
+    "decode_tok_s": 34.168894,
+    "throughput_chunks_s": 34.168894,
+    "total_output_chunks": 5810,
+    "requests_per_s": 0.117621,
+    "avg_output_chunks_per_request": 290.5,
+    "wall_s": 170.037697
+  },
+  "delta": {
+    "p50_total_ms": {
+      "baseline": 13407.927989959717,
+      "best": 13415.804743766785
+    },
+    "p95_total_ms": {
+      "baseline": 14573.268103599548,
+      "best": 14561.698305606842
+    },
+    "p50_ttft_ms": {
+      "baseline": 548.3134984970093,
+      "best": 552.1460771560669
+    },
+    "p95_ttft_ms": {
+      "baseline": 564.1180872917175,
+      "best": 564.614725112915
+    },
+    "decode_tok_s": {
+      "baseline": 34.168894,
+      "best": 34.166583
+    },
+    "wall_s": {
+      "baseline": 170.037697,
+      "best": 170.049199
+    },
+    "improvement_pct": {
+      "p95_total_ms": 0.079,
+      "p95_ttft_ms": -0.088,
+      "decode_tok_s": -0.007
+    }
+  },
+  "workload": {
+    "isl": 2048,
+    "osl": 512,
+    "concurrency": 1,
+    "requests": 20
+  }
+}

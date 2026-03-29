@@ -1,0 +1,84 @@
+{
+  "combo_id": "10110",
+  "flags": [
+    "--enable-chunked-prefill",
+    "--no-enforce-eager",
+    "--max-num-batched-tokens",
+    "3072",
+    "--enable-prefix-caching"
+  ],
+  "assignment": {
+    "enable_chunked_prefill": true,
+    "enforce_eager": false,
+    "max_num_batched_tokens": true,
+    "enable_prefix_caching": true,
+    "disable_log_stats": false
+  },
+  "client_stats": {
+    "p50_total_ms": 3505.2850246429443,
+    "p95_total_ms": 3528.6205649375916,
+    "p95_e2e_latency_ms": 3528.6205649375916,
+    "p99_total_ms": 3530.4446864128113,
+    "p50_ttft_ms": 60.683369636535645,
+    "p95_ttft_ms": 80.10306358337402,
+    "p99_ttft_ms": 80.76479911804199,
+    "decode_tok_s": 33.623549,
+    "throughput_chunks_s": 33.623549,
+    "total_output_chunks": 2111,
+    "requests_per_s": 0.318556,
+    "avg_output_chunks_per_request": 105.55,
+    "wall_s": 62.783378
+  },
+  "baseline_stats": {
+    "p50_total_ms": 3502.9690265655518,
+    "p95_total_ms": 3531.2777996063232,
+    "p95_e2e_latency_ms": 3531.2777996063232,
+    "p99_total_ms": 3532.8165340423584,
+    "p50_ttft_ms": 59.801697731018066,
+    "p95_ttft_ms": 81.8083643913269,
+    "p99_ttft_ms": 81.84877157211304,
+    "decode_tok_s": 33.639807,
+    "throughput_chunks_s": 33.639807,
+    "total_output_chunks": 2111,
+    "requests_per_s": 0.31871,
+    "avg_output_chunks_per_request": 105.55,
+    "wall_s": 62.753036
+  },
+  "delta": {
+    "p50_total_ms": {
+      "baseline": 3502.9690265655518,
+      "best": 3505.2850246429443
+    },
+    "p95_total_ms": {
+      "baseline": 3531.2777996063232,
+      "best": 3528.6205649375916
+    },
+    "p50_ttft_ms": {
+      "baseline": 59.801697731018066,
+      "best": 60.683369636535645
+    },
+    "p95_ttft_ms": {
+      "baseline": 81.8083643913269,
+      "best": 80.10306358337402
+    },
+    "decode_tok_s": {
+      "baseline": 33.639807,
+      "best": 33.623549
+    },
+    "wall_s": {
+      "baseline": 62.753036,
+      "best": 62.783378
+    },
+    "improvement_pct": {
+      "p95_total_ms": 0.075,
+      "p95_ttft_ms": 2.085,
+      "decode_tok_s": -0.048
+    }
+  },
+  "workload": {
+    "isl": "unknown",
+    "osl": "unknown",
+    "concurrency": 1,
+    "requests": 20
+  }
+}

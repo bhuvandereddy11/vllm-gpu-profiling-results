@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "reason": "ok",
+  "server_cmd": [
+    "vllm",
+    "serve",
+    "/home/ubuntu/gpu-profiling/models/qwen3b",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8000",
+    "--dtype",
+    "float16",
+    "--gpu-memory-utilization",
+    "0.85",
+    "--max-model-len",
+    "5120",
+    "--enable-chunked-prefill",
+    "--enforce-eager",
+    "--max-num-batched-tokens",
+    "6144",
+    "--enable-prefix-caching"
+  ],
+  "server_stdout_tail": "/s, Running: 4 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.8%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:03:04 [loggers.py:257] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 129.2 tokens/s, Running: 4 reqs, Waiting: 0 reqs, GPU KV cache usage: 7.7%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:03:14 [loggers.py:257] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 128.8 tokens/s, Running: 4 reqs, Waiting: 0 reqs, GPU KV cache usage: 8.5%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:03:24 [loggers.py:257] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 128.0 tokens/s, Running: 4 reqs, Waiting: 0 reqs, GPU KV cache usage: 9.4%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     127.0.0.1:37066 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     127.0.0.1:37066 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:03:34 [loggers.py:257] Engine 000: Avg prompt throughput: 413.4 tokens/s, Avg generation throughput: 114.0 tokens/s, Running: 4 reqs, Waiting: 0 reqs, GPU KV cache usage: 8.8%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     127.0.0.1:45266 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     127.0.0.1:45266 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     127.0.0.1:45266 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:03:44 [loggers.py:257] Engine 000: Avg prompt throughput: 620.0 tokens/s, Avg generation throughput: 107.8 tokens/s, Running: 4 reqs, Waiting: 0 reqs, GPU KV cache usage: 8.3%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     127.0.0.1:37068 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:03:54 [loggers.py:257] Engine 000: Avg prompt throughput: 206.7 tokens/s, Avg generation throughput: 122.2 tokens/s, Running: 4 reqs, Waiting: 0 reqs, GPU KV cache usage: 7.7%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     127.0.0.1:37080 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:04:04 [loggers.py:257] Engine 000: Avg prompt throughput: 206.7 tokens/s, Avg generation throughput: 122.2 tokens/s, Running: 4 reqs, Waiting: 0 reqs, GPU KV cache usage: 7.2%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:04:14 [loggers.py:257] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 128.4 tokens/s, Running: 4 reqs, Waiting: 0 reqs, GPU KV cache usage: 8.0%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:04:24 [loggers.py:257] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 127.6 tokens/s, Running: 4 reqs, Waiting: 0 reqs, GPU KV cache usage: 8.9%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:04:34 [loggers.py:257] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 126.4 tokens/s, Running: 4 reqs, Waiting: 0 reqs, GPU KV cache usage: 9.7%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:04:44 [loggers.py:257] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 107.4 tokens/s, Running: 3 reqs, Waiting: 0 reqs, GPU KV cache usage: 7.7%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:04:54 [loggers.py:257] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 59.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.6%, Prefix cache hit rate: 0.2%\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO 02-26 17:05:01 [launcher.py:110] Shutting down FastAPI HTTP server.\n",
+  "server_stderr_tail": "\u001b[0;36m(EngineCore_DP0 pid=257287)\u001b[0;0m \rLoading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]\n\u001b[0;36m(EngineCore_DP0 pid=257287)\u001b[0;0m \rLoading safetensors checkpoint shards:  50% Completed | 1/2 [00:02<00:02,  2.08s/it]\n\u001b[0;36m(EngineCore_DP0 pid=257287)\u001b[0;0m \rLoading safetensors checkpoint shards: 100% Completed | 2/2 [00:05<00:00,  2.87s/it]\n\u001b[0;36m(EngineCore_DP0 pid=257287)\u001b[0;0m \rLoading safetensors checkpoint shards: 100% Completed | 2/2 [00:05<00:00,  2.75s/it]\n\u001b[0;36m(EngineCore_DP0 pid=257287)\u001b[0;0m \n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     Started server process [257269]\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     Waiting for application startup.\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     Application startup complete.\n[rank0]:[W226 17:05:01.480313089 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     Shutting down\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     Waiting for application shutdown.\n\u001b[0;36m(APIServer pid=257269)\u001b[0;0m INFO:     Application shutdown complete.\n",
+  "client_stats": {
+    "p50_total_ms": 16396.928548812866,
+    "p95_total_ms": 67434.80820655823,
+    "p95_e2e_latency_ms": 67434.80820655823,
+    "p99_total_ms": 68155.59910774231,
+    "p50_ttft_ms": 605.0018072128296,
+    "p95_ttft_ms": 2061.411154270172,
+    "p99_ttft_ms": 2102.9202008247375,
+    "decode_tok_s": 110.823653,
+    "throughput_chunks_s": 110.823653,
+    "total_output_chunks": 17984,
+    "requests_per_s": 0.123247,
+    "avg_output_chunks_per_request": 899.2,
+    "wall_s": 162.275827
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "warmup_requests": 3,
+  "num_requests": 20,
+  "total_sent": 23,
+  "ok_requests": 20,
+  "failed_requests": 0,
+  "error_count": 0,
+  "error_rate": 0.0,
+  "stats": {
+    "p50_total_ms": 3584.731101989746,
+    "p95_total_ms": 3593.877649307251,
+    "p95_e2e_latency_ms": 3593.877649307251,
+    "p99_total_ms": 3597.2385120391846,
+    "p50_ttft_ms": 79.48410511016846,
+    "p95_ttft_ms": 81.79683685302734,
+    "p99_ttft_ms": 82.42668151855469,
+    "decode_tok_s": 32.885267,
+    "throughput_chunks_s": 32.885267,
+    "total_output_chunks": 2111,
+    "requests_per_s": 0.311561,
+    "avg_output_chunks_per_request": 105.55,
+    "wall_s": 64.192881
+  },
+  "failures_sample": []
+}
